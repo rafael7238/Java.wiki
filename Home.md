@@ -12,7 +12,7 @@
 # Variáveis e Constantes
 * Constante -> inserir antes do tipo da variável a palavra FINAL
 ## Inferência de Tipo:
-* var a = 4.5;
+* var a = 4.5;  //Quando criamos uma variável do tipo VAR, temos que inicializar ela automaticamente com algum valor.
 
 # Jshell
 * Inserir o comando Jshell, que é um interpretador Java. 
