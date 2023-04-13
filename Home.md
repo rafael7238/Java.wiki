@@ -11,3 +11,8 @@
 
 # Variáveis e Constantes
 * Constante -> inserir antes do tipo da variável a palavra FINAL
+
+# Jshell
+* Inserir o comando Jshell, que é um interpretador Java. 
+* Se eu inserir no Jshell 5/9,  a resposta será 0, porque ele divide em números inteiros.
+* Se inserir no Jshell 5.0/9.0, a resposta será 0.55555, porque ele divide em números do tipo double
