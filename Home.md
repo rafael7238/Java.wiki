@@ -11,6 +11,8 @@
 
 # Variáveis e Constantes
 * Constante -> inserir antes do tipo da variável a palavra FINAL
+## Inferência de Tipo:
+* var a = 4.5;
 
 # Jshell
 * Inserir o comando Jshell, que é um interpretador Java. 
