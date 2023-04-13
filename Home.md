@@ -8,3 +8,6 @@
 * // Comentário de 1 linha.
 * /* Comentários de Várias Linhas*/
 * /** Comentários do Tipo Java Doc
+
+# Variáveis e Constantes
+* Constante -> inserir antes do tipo da variável a palavra FINAL
