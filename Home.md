@@ -16,3 +16,4 @@
 * Inserir o comando Jshell, que é um interpretador Java. 
 * Se eu inserir no Jshell 5/9,  a resposta será 0, porque ele divide em números inteiros.
 * Se inserir no Jshell 5.0/9.0, a resposta será 0.55555, porque ele divide em números do tipo double
+* double v1 = 5;double v2=9; ystem.out.println(v1/v2);
