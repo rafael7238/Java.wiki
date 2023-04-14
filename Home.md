@@ -19,3 +19,14 @@
 * Se eu inserir no Jshell 5/9,  a resposta será 0, porque ele divide em números inteiros.
 * Se inserir no Jshell 5.0/9.0, a resposta será 0.55555, porque ele divide em números do tipo double
 * double v1 = 5;double v2=9; ystem.out.println(v1/v2);
+
+
+# Tipos Primitivos
+1. Byte -> apenas 1 byte de armazenamento. De -128 até +127
+2. Short -> 2 bytes de armazenamento. De -32.767 até +32.767
+3. Int -> 4 bytes de armazenamento. De 2 bilhoes
+4. Long -: 8 bytes de armazenamento. Número bem grande
+5. Double -> 8 Bytes. Dobro do float.
+6. Float -> 4 Bytes.
+7. Char -> 
+8. Boolean -> V ou F. 
