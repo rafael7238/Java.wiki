@@ -30,3 +30,13 @@
 6. Float -> 4 Bytes.
 7. Char -> 
 8. Boolean -> V ou F. 
+
+# String
+* String s = "Boa Tarde";
+* System.out.println(s.concat("!!!!!"));
+* System.out.println(s.concat(s+"!!!!"));
+* System.out.println(s.endsWith("Boa"));
+* System.out.println(s.startsWith("Boa"));
+* System.out.println(s.toLowerCase().startsWith("boa"));
+* System.out.println(s.toLowerCase().length());
+* System.out.println(s.equalsIgnoreCase("boa tarde"));
