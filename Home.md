@@ -69,3 +69,12 @@
 * int i = 240;
 * byte bb = (byte)i;
 * System.out.println(bb); //Aqui foi para -16, porque o valor de 240 ultrapassou o valor do Range do Byte.
+
+# Conversões Número para String
+* Integer num1 = 1000;
+* System.out.println(num1.toString().length());
+* System.out.println(Double.toString(10.587));
+* String valor1= JOptionPane.showInputDialog("Digite o primeiro número");
+* System.out.println(valor1);
+* double numero1 =Double.parseDouble(valor1);
+* //BigDecimal -> Para precisão
