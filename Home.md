@@ -55,6 +55,6 @@
 * System.out.println(s.toString());
 
 # Conversões dos tipos primitivos
-* Implícitas e Explícitas
+* Implícitas e Explícitas -> Java não analisa Valores, analisa tipos
 * Implícitas -> Consegue fazer dos valores menores para os maiores. (Ex: Short para Int).
 * Explícitas -> Quando converte de um tipo de maior valor para o menor (Ex: Int para Short).
