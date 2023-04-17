@@ -41,3 +41,15 @@
 * System.out.println(s.toLowerCase().startsWith("boa"));
 * System.out.println(s.toLowerCase().length());
 * System.out.println(s.equalsIgnoreCase("boa tarde"));
+
+* Wrappers
+* Byte b = 100;
+* Short  s = 1000;
+* Integer i = 1000;//Integer.parseInt(entrada.next()); //int (tipo primitivo)
+* Long l = 10000L;
+* Boolean bo = Boolean.parseBoolean("true");
+* Character c = '#';
+* Float f = 123.10F;
+* Double d = 123.1047;*
+* System.out.println(b.byteValue());
+* System.out.println(s.toString());
