@@ -30,6 +30,7 @@
 6. Float -> 4 Bytes.
 7. Char -> 
 8. Boolean -> V ou F. 
+* Tudo em Java é Objetos, menos os tipos Primitivos. Entretanto existe os Wrappers, que são Classes dos tipos primitivos.
 
 # String
 * String s = "Boa Tarde";
