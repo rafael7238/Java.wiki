@@ -58,3 +58,14 @@
 * Implícitas e Explícitas -> Java não analisa Valores, analisa tipos
 * Implícitas -> Consegue fazer dos valores menores para os maiores. (Ex: Short para Int).
 * Explícitas -> Quando converte de um tipo de maior valor para o menor (Ex: Int para Short).
+* double a = 1; //conversao implicita
+* System.out.println(a);
+* float c = 1.1233456988F;
+* float b = (float) 1.1233456988; //Conversão Explícita (Cast), pode perder valor. Nesse caso, truncou o valor.
+* double d = 1.1233456988;
+* System.out.println(c);
+* System.out.println(b);
+* System.out.println(d); //Não truncou o valor
+* int i = 240;
+* byte bb = (byte)i;
+* System.out.println(bb); //Aqui foi para -16, porque o valor de 240 ultrapassou o valor do Range do Byte.
