@@ -42,7 +42,7 @@
 * System.out.println(s.toLowerCase().length());
 * System.out.println(s.equalsIgnoreCase("boa tarde"));
 
-* Wrappers
+#  Wrappers
 * Byte b = 100;
 * Short  s = 1000;
 * Integer i = 1000;//Integer.parseInt(entrada.next()); //int (tipo primitivo)
@@ -53,3 +53,8 @@
 * Double d = 123.1047;*
 * System.out.println(b.byteValue());
 * System.out.println(s.toString());
+
+# Conversões dos tipos primitivos
+* Implícitas e Explícitas
+* Implícitas -> Consegue fazer dos valores menores para os maiores. (Ex: Short para Int).
+* Explícitas -> Quando converte de um tipo de maior valor para o menor (Ex: Int para Short).
